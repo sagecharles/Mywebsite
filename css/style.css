@@ -1,0 +1,125 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    padding: 0;
+    margin: 0;
+    background-color: rgb(210, 210, 195);
+}
+.container{
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+ul{
+    margin: 0;
+    padding: 0;
+}
+.button_1{
+    height: 38px;
+    background: #95e7e7;
+    border: 0;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: #fff;
+}
+header{
+    background: #95e7e7;
+    color: #fff;
+    padding-top: 30px;
+    min-height: 70px;
+    border-bottom: #97e4e4 3px solid;
+}
+header a{
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 16px;
+}
+header li{
+    float: left;
+    display: inline;
+    padding: 0 20PX 0 20px;
+}
+header #branding{
+    float: left;
+}
+header #branding h1{
+    margin: 0;
+}
+header nav{
+    float: right;
+    margin-top: 10px;
+}
+header .highlight, header .current a{
+    color: #19a2cf;
+    font-weight: bold;
+}
+header a:hover{
+    color: #94dbf3;
+    font-weight: bold;
+}
+/*showcase*/
+#showcase{
+    min-height: 100px;
+    width: auto;
+    background:url('../img/720px-Tahiti\,_French_Polynesia_-_NASA_Earth_Observatory.jpg')  0 -400px;
+    text-align:center;
+    color:#fff;
+}
+#showcase h1{
+margin-top: 30px;
+font-size: 34px;
+margin-bottom: 0px;
+}
+#showcase p{
+    font-size: 30px;
+    text-align: center;
+    color: #19a2cf;
+}
+#booking{
+    padding: 15px;
+    color: #fff;
+    background: #95e7e7;
+}
+#booking h1{
+    float: left;
+}
+#booking form {
+    float: right;
+    margin-top: 15px;
+}
+#booking input[type="email"]{
+    padding: 4px;
+    height: 25px;
+    width: 250px;
+}
+#boxes{
+    margin-top: 20px;
+}
+#boxes .box{
+    margin-top: 0px;
+    float: left;
+    text-align: center;
+    color: #fff;
+    width: 50%;
+    padding: -1px;
+    
+}
+#boxes .box img{
+    margin-top: 0px;
+    width: 600px;
+    height: 500px;
+
+}
+#boxes .content{
+    text-align: center;
+    color: #fff;
+}
+footer{
+    padding: 20px;
+    margin-top: 20px;
+    color: #fff;
+    background-color: #95e7e7;
+    text-align: center;
+}
